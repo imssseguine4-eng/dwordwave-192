@@ -1,0 +1,5 @@
+{
+  "name": "DailyGrid Blog",
+  "description": "A static blog website focused on providing information about the latest supermarket specials and offers, designed for easy deployment on free static hosting platforms.",
+  "requestFramePermissions": []
+}

@@ -1,0 +1,89 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - DailyGrid Blog</title>
+    <meta name="description" content="Get in touch with DailyGrid Blog. We welcome your feedback, questions, and suggestions about supermarket specials and saving tips.">
+    <meta name="keywords" content="contact, feedback, questions, grocery blog, supermarket specials">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="site-name"><a href="index.html">DailyGrid Blog</a></div>
+        <nav class="main-nav">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="offers.html">Offers</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+        <form class="search-form" action="search.html" method="GET">
+            <input type="search" name="q" placeholder="Search articles..." aria-label="Search articles">
+            <button type="submit">Search</button>
+        </form>
+    </header>
+
+    <div class="container">
+        <div class="main-layout">
+            <main>
+                <header class="page-header">
+                    <h1>Contact Us</h1>
+                    <p>Have a question, a tip, or some feedback for us? We'd love to hear from you! Please use the form below to get in touch, and we'll do our best to respond as soon as possible.</p>
+                </header>
+                
+                <section>
+                    <form class="contact-form" action="#" method="POST">
+                        <div>
+                            <label for="name">Name</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        <div>
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div>
+                            <label for="subject">Subject</label>
+                            <input type="text" id="subject" name="subject" required>
+                        </div>
+                        <div>
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" rows="6" required></textarea>
+                        </div>
+                        <div>
+                            <button type="submit">Send Message</button>
+                        </div>
+                    </form>
+                    <p style="margin-top: 1rem; font-size: 0.9em;"><strong>Note:</strong> This is a static website, so this form is for demonstration purposes only and does not send emails.</p>
+                </section>
+            </main>
+            <aside class="sidebar">
+                <div class="widget">
+                    <h4 class="widget-title">Explore Our Tips</h4>
+                     <p>Before you go, why not check out our money-saving guides? Our <a href="offers.html">Offers</a> page has all our articles categorized by supermarket.</p>
+                </div>
+                <div class="widget">
+                    <h4 class="widget-title">Find Deals Now</h4>
+                    <div class="promo-text">
+                        <p>Looking for instant savings? Head over to <a href="https://risij.co.za/">risij.co.za</a> to see every current supermarket special in one place!</p>
+                    </div>
+                </div>
+            </aside>
+        </div>
+    </div>
+
+    <footer class="site-footer">
+        <p>© 2024 DailyGrid Blog – All rights reserved</p>
+        <ul class="quick-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="offers.html">Offers</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </footer>
+
+</body>
+</html>
